@@ -1,0 +1,53 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+decode check done
+{'variant': 'A_original', 'N': 0, 'chars_per_token': 2.3495703300538, 'lt_en_ratio': 2.056835266821346, 'en_tokens': 53875, 'aligned_pct': 57.66971279373368}
+{'variant': 'B_frequency', 'N': 1000, 'chars_per_token': 3.1068678596385233, 'lt_en_ratio': 1.5633434187812076, 'en_tokens': 53873, 'aligned_pct': 42.59138381201044}
+{'variant': 'B_frequency', 'N': 2000, 'chars_per_token': 3.363456672991777, 'lt_en_ratio': 1.4452220077220077, 'en_tokens': 53872, 'aligned_pct': 37.20626631853786}
+{'variant': 'B_frequency', 'N': 4000, 'chars_per_token': 3.677369745201532, 'lt_en_ratio': 1.3267435169200497, 'en_tokens': 53871, 'aligned_pct': 31.886422976501304}
+{'variant': 'B_frequency', 'N': 8000, 'chars_per_token': 4.038785026966892, 'lt_en_ratio': 1.2109601247493873, 'en_tokens': 53868, 'aligned_pct': 24.18407310704961}
+{'variant': 'B_frequency', 'N': 16000, 'chars_per_token': 4.423610753335662, 'lt_en_ratio': 1.1032344312822608, 'en_tokens': 53858, 'aligned_pct': 16.64490861618799}
+{'variant': 'C_morphology', 'N': 1000, 'chars_per_token': 2.9651471600436263, 'lt_en_ratio': 1.6334341878120766, 'en_tokens': 53873, 'aligned_pct': 54.63446475195823}
+{'variant': 'C_morphology', 'N': 2000, 'chars_per_token': 3.1419191683516523, 'lt_en_ratio': 1.541031685631021, 'en_tokens': 53873, 'aligned_pct': 53.29634464751958}
+{'variant': 'C_morphology', 'N': 4000, 'chars_per_token': 3.3519314572848122, 'lt_en_ratio': 1.441358826805272, 'en_tokens': 53870, 'aligned_pct': 50.45691906005222}
+{'variant': 'C_morphology', 'N': 8000, 'chars_per_token': 3.555943778289526, 'lt_en_ratio': 1.3577700633040637, 'en_tokens': 53867, 'aligned_pct': 47.84595300261097}
+{'variant': 'C_morphology', 'N': 16000, 'chars_per_token': 3.7260612324441738, 'lt_en_ratio': 1.2908837727441516, 'en_tokens': 53860, 'aligned_pct': 46.11618798955614}
+     variant     N  chars_per_token  lt_en_ratio  en_tokens  aligned_pct
+  A_original     0            2.350        2.057      53875       57.670
+ B_frequency  1000            3.107        1.563      53873       42.591
+ B_frequency  2000            3.363        1.445      53872       37.206
+ B_frequency  4000            3.677        1.327      53871       31.886
+ B_frequency  8000            4.039        1.211      53868       24.184
+ B_frequency 16000            4.424        1.103      53858       16.645
+C_morphology  1000            2.965        1.633      53873       54.634
+C_morphology  2000            3.142        1.541      53873       53.296
+C_morphology  4000            3.352        1.441      53870       50.457
+C_morphology  8000            3.556        1.358      53867       47.846
+C_morphology 16000            3.726        1.291      53860       46.116
+namuose
+  A_original    3 tokens:  nam | u | ose
+  B_frequency   1 tokens:  namuose
+  C_morphology  1 tokens:  namuose
+gyventojų
+  A_original    4 tokens:  gy | vent | oj | ų
+  B_frequency   1 tokens:  gyventojų
+  C_morphology  2 tokens:  gyventoj | ų
+valstybės
+  A_original    5 tokens:  val | sty | b | ė | s
+  B_frequency   1 tokens:  valstybės
+  C_morphology  2 tokens:  valstyb | ės
+nepriklausomybės
+  A_original    7 tokens:  nep | rik | laus | omy | b | ė | s
+  B_frequency   1 tokens:  nepriklausomybės
+  C_morphology  2 tokens:  nepriklausomyb | ės
+savivaldybėje
+  A_original    6 tokens:  sav | ival | dy | b | ė | je
+  B_frequency   1 tokens:  savivaldybėje
+  C_morphology  2 tokens:  savivaldyb | ėje
+tarptautinių
+  A_original    5 tokens:  tar | pt | aut | ini | ų
+  B_frequency   1 tokens:  tarptautinių
+  C_morphology  2 tokens:  tarptaut | inių
+pakrantėje
+  A_original    4 tokens:  pak | rant | ė | je
+  B_frequency   2 tokens:  pakrant | ėje
+  C_morphology  2 tokens:  pakrant | ėje

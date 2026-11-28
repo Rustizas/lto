@@ -1,0 +1,5 @@
+969,587 different words
+lemmatized 200,000 words; they cover 96.3% of the text
+88,206 words got a stem|ending split, e.g. ['nam|ų', 'gyventoj|ų', 'valstyb|ės', 'nepriklausomyb|ės', 'šal|ių', 'met|ų']
+reference: 3,064 treebank test words with a split, e.g. ['nam|ų', 'gyventoj|ų', 'valstyb|ės', 'nepriklausomyb|ės', 'šal|ių', 'met|ų']
+spaCy stems agree with the treebank on 2,396 of 2,632 shared words (91%)

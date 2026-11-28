@@ -1,0 +1,28 @@
+namuose
+  A_original    3 tokens:  nam | u | ose
+  B_frequency   1 tokens:  namuose
+  C_morphology  1 tokens:  namuose
+gyventojų
+  A_original    4 tokens:  gy | vent | oj | ų
+  B_frequency   1 tokens:  gyventojų
+  C_morphology  2 tokens:  gyventoj | ų
+valstybės
+  A_original    5 tokens:  val | sty | b | ė | s
+  B_frequency   1 tokens:  valstybės
+  C_morphology  2 tokens:  valstyb | ės
+nepriklausomybės
+  A_original    7 tokens:  nep | rik | laus | omy | b | ė | s
+  B_frequency   1 tokens:  nepriklausomybės
+  C_morphology  2 tokens:  nepriklausomyb | ės
+savivaldybėje
+  A_original    6 tokens:  sav | ival | dy | b | ė | je
+  B_frequency   1 tokens:  savivaldybėje
+  C_morphology  2 tokens:  savivaldyb | ėje
+tarptautinių
+  A_original    5 tokens:  tar | pt | aut | ini | ų
+  B_frequency   1 tokens:  tarptautinių
+  C_morphology  2 tokens:  tarptaut | inių
+pakrantėje
+  A_original    4 tokens:  pak | rant | ė | je
+  B_frequency   2 tokens:  pakrant | ėje
+  C_morphology  2 tokens:  pakrant | ėje
