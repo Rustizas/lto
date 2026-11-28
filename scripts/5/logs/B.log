@@ -1,0 +1,38 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+B: 4,000 new tokens
+268,000 documents, 1,132,458,865 characters -> 311,237,143 tokens (3.64 characters per token)
+303,942 blocks -> 2,374 steps
+{'run': 'B', 'step': 0, 'text_read': 0.0, 'tokens_read': 0, 'train_hours': 0.0, 'bpc_fineweb_lt': 3.0466288936992196, 'bpc_flores_lt': 3.25572347011435, 'bpc_flores_en': 1.0794330774572214}
+/usr/local/lib/python3.12/dist-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step 1/2,374  loss 7.046  1.0 min
+step 101/2,374  loss 3.627  4.3 min
+{'run': 'B', 'step': 148, 'text_read': 0.062342038753159225, 'tokens_read': 19398656, 'train_hours': 0.09813449409272935, 'bpc_fineweb_lt': 1.4780941213129553, 'bpc_flores_lt': 1.588880250490922, 'bpc_flores_en': 1.2139596826785173}
+step 201/2,374  loss 3.290  7.7 min
+{'run': 'B', 'step': 297, 'text_read': 0.12510530749789384, 'tokens_read': 38928384, 'train_hours': 0.18134535127215914, 'bpc_fineweb_lt': 1.3321980873683514, 'bpc_flores_lt': 1.4406745648961954, 'bpc_flores_en': 1.285085593361287}
+step 301/2,374  loss 2.945  11.0 min
+step 401/2,374  loss 2.937  14.4 min
+step 501/2,374  loss 2.919  17.7 min
+{'run': 'B', 'step': 594, 'text_read': 0.2502106149957877, 'tokens_read': 77856768, 'train_hours': 0.3474462652206421, 'bpc_fineweb_lt': 1.2390820754466416, 'bpc_flores_lt': 1.346920083343853, 'bpc_flores_en': 1.3439266850478893}
+step 601/2,374  loss 2.741  21.1 min
+step 701/2,374  loss 2.903  24.4 min
+step 801/2,374  loss 2.638  27.8 min
+step 901/2,374  loss 2.632  31.1 min
+step 1,001/2,374  loss 2.783  34.5 min
+step 1,101/2,374  loss 2.592  37.8 min
+{'run': 'B', 'step': 1187, 'text_read': 0.5, 'tokens_read': 155582464, 'train_hours': 0.6790331625938415, 'bpc_fineweb_lt': 1.1612780132534184, 'bpc_flores_lt': 1.2833746069433294, 'bpc_flores_en': 1.3993332111277523}
+step 1,201/2,374  loss 2.813  41.2 min
+step 1,301/2,374  loss 2.714  44.6 min
+step 1,401/2,374  loss 2.730  47.9 min
+step 1,501/2,374  loss 2.268  51.3 min
+step 1,601/2,374  loss 2.559  54.6 min
+step 1,701/2,374  loss 2.624  58.0 min
+step 1,801/2,374  loss 2.427  61.3 min
+step 1,901/2,374  loss 2.403  64.7 min
+step 2,001/2,374  loss 2.703  68.0 min
+step 2,101/2,374  loss 2.682  71.4 min
+step 2,201/2,374  loss 2.487  74.7 min
+step 2,301/2,374  loss 2.371  78.1 min
+step 2,374/2,374  loss 2.408  80.6 min
+{'run': 'B', 'step': 2374, 'text_read': 1.0, 'tokens_read': 311164928, 'train_hours': 1.3431991927491294, 'bpc_fineweb_lt': 1.1164547998389114, 'bpc_flores_lt': 1.242000234368337, 'bpc_flores_en': 1.3982091425748056}
+saved data/models/B
